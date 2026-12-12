@@ -11,6 +11,7 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/* \
     && git clone https://github.com/smogon/pokemon-showdown.git . \
     && git checkout "${SHOWDOWN_COMMIT}"
+COPY fakemons/ /build/data/mods/fakemons/
 RUN npm install --omit=dev --ignore-scripts \
     && node build
 
