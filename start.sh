@@ -23,4 +23,6 @@ ln -sfn /data/config /app/config
 
 # Railway assigns a dynamic port via $PORT; Showdown accepts the port as argv[1].
 cd /app
-exec node pokemon-showdown "${PORT:-8000}"
+exec node pokemon-showdown --skip-build "${PORT:-8000}"
+
+
